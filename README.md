@@ -9,7 +9,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Android%2010%2B%20(API%2029%2B)-0F766E?style=flat-square&logo=android&logoColor=white)](https://developer.android.com)
 [![Language](https://img.shields.io/badge/Kotlin-2.0.21-4F46E5?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org)
 [![Package](https://img.shields.io/badge/Package-com.unifi.qr-171717?style=flat-square)](app/build.gradle.kts)
-[![Release](https://img.shields.io/badge/Release-v1.0.0-4F46E5?style=flat-square)](https://github.com/buildsbydipankar/unifiqr/releases)
+[![Release](https://img.shields.io/badge/Release-v1.0.0-4F46E5?style=flat-square)](https://github.com/buildsbydipankar/UniFiQR/releases)
 
 <br />
 
@@ -126,7 +126,7 @@ upi://pay?pa=merchant%40okaxis&pn=UPI%20Payment&am=1250.00&cu=INR
 ## Installation & Building
 
 ### Option 1: Install Prebuilt APK
-1. Download **`UniFiQR-v1.0.0.apk`** from the [Releases](https://github.com/buildsbydipankar/unifiqr/releases) page on an Android 10 (API 29) or newer device.
+1. Download **`UniFiQR-v1.0.0.apk`** from the [Releases](https://github.com/buildsbydipankar/UniFiQR/releases) page on an Android 10 (API 29) or newer device.
 2. Allow installation from your browser/file manager if prompted, and install **UniFi QR**.
 
 ### Option 2: Build from Source
